@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUAY MASTER</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #121212; color: white; font-family: sans-serif; overflow-x: hidden; }
+        .bg-blur-orange {
+            position: absolute; width: 300px; height: 300px;
+            background: rgba(255, 120, 0, 0.4); border-radius: 50%;
+            filter: blur(80px); z-index: -1;
+        }
+    </style>
+</head>
+<body class="relative min-h-screen p-6 md:p-10">
+
+    <div class="bg-blur-orange top-[-100px] right-[-50px]"></div>
+    <div class="bg-blur-orange bottom-[-50px] left-[-100px]"></div>
+
+    <h1 class="text-3xl md:text-4xl font-extrabold uppercase tracking-widest text-white mb-10 ml-2">
+        MUAY MASTER
+    </h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div id="col-1" class="space-y-6"></div>
+        <div id="col-2" class="space-y-6"></div>
+
+        <div id="full-set-col" class="relative bg-black/60 p-8 rounded-3xl border border-gray-800 flex flex-col justify-between group min-h-[500px]">
+            <div class="absolute top-6 right-6 text-orange-500 text-2xl font-bold opacity-70">*</div>
+
+            <div class="z-10 mt-10">
+                <h2 id="set-name" class="text-3xl font-bold uppercase tracking-tight">Set Loading...</h2>
+                <p id="set-desc" class="text-gray-400 mt-2 max-w-xs">Full foundational drills.</p>
+            </div>
+
+            <img id="fighter-img" src="" alt="Fighter" class="absolute bottom-0 right-0 h-[80%] object-contain origin-bottom transition-transform duration-300 group-hover:scale-105">
+
+            <button id="start-set-btn" class="z-10 w-full mt-auto bg-orange-600 text-white font-bold py-4 rounded-full uppercase tracking-widest hover:bg-orange-700 transition duration-300 shadow-lg">
+                START MASTER SET
+            </button>
+        </div>
+
+    </div>
+
+    <template id="exercise-card-template">
+        <div class="exercise-card bg-[#2A2A2A] p-6 rounded-3xl relative overflow-hidden group border border-transparent hover:border-orange-500 transition-all duration-300">
+            <img class="visual-img absolute inset-0 w-full h-full object-cover opacity-20 transition-opacity duration-300 group-hover:opacity-40" src="" alt="exercise visual">
+            
+            <div class="relative z-10 flex flex-col h-full justify-between min-h-[160px]">
+                <h3 class="ex-name text-xl font-semibold uppercase text-white/90">Loading...</h3>
+                
+                <button class="ex-btn w-32 mt-4 bg-orange-600/90 text-white text-sm font-bold py-2.5 rounded-full uppercase tracking-wider hover:bg-orange-600 transition shadow-md">
+                    VIEW
+                </button>
+            </div>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
