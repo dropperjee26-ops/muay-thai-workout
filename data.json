@@ -1,47 +1,59 @@
 {
   "exercises": [
     {
-      "id": "jab-cross",
-      "name": "Jab-Cross Combo",
-      "visualUrl": "images/jab_visual.png",
-      "gifUrl": "images/jab_demo.gif",
-      "description": "Basic 1-2 punch combination."
+      "id": "shadow-boxing",
+      "name": "Shadow Boxing",
+      "visualUrl": "images/shadow.png",
+      "gifUrl": "images/shadow.gif",
+      "description": "Warm up! Focus on movement and basic 1-2 punches."
     },
     {
-      "id": "roundhouse-kick",
-      "name": "Thai Roundhouse Kick",
-      "visualUrl": "images/kick_visual.png",
-      "gifUrl": "images/kick_demo.gif",
-      "description": "Powerful leg kick."
+      "id": "jab-cross-hook",
+      "name": "Jab-Cross-Hook",
+      "visualUrl": "images/punch.png",
+      "gifUrl": "images/punch.gif",
+      "description": "Speed and rotation. Keep your guard up!"
     },
     {
       "id": "teep-kick",
-      "name": "Front Teep Kick",
-      "visualUrl": "images/teep_visual.png",
-      "gifUrl": "images/teep_demo.gif",
-      "description": "Push kick to create space."
+      "name": "Front Teep (Push Kick)",
+      "visualUrl": "images/teep.png",
+      "gifUrl": "images/teep.gif",
+      "description": "Control and balance. Use your ball of the foot."
     },
     {
-      "id": "clinch-knee",
-      "name": "Clinch Knee Strike",
-      "visualUrl": "images/knee_visual.png",
-      "gifUrl": "images/knee_demo.gif",
-      "description": "Knee strikes from the clinch."
+      "id": "roundhouse-kick",
+      "name": "Thai Roundhouse",
+      "visualUrl": "images/kick.png",
+      "gifUrl": "images/kick.gif",
+      "description": "Turn your hip! Slice through the target."
+    },
+    {
+      "id": "power-knees",
+      "name": "Clinch Knees",
+      "visualUrl": "images/knee.png",
+      "gifUrl": "images/knee.gif",
+      "description": "Drive your knees upward. Imagine the clinch."
     }
   ],
   "full_set": {
-    "name": "Muay Master Foundation",
-    "description": "Full core technique sequence.",
-    "visualUrl": "images/full_set_bg.png",
-    "fighterUrl": "images/cartoon_fighter.png",
+    "name": "Muay Master 15-Min Drills",
+    "description": "High intensity technique + cardio sequence.",
+    "fighterUrl": "images/fighter.png",
     "sequence": [
-      { "id": "jab-cross", "workTime": 30 },
-      { "id": "rest", "restTime": 10 },
-      { "id": "roundhouse-kick", "workTime": 30 },
-      { "id": "rest", "restTime": 10 },
-      { "id": "teep-kick", "workTime": 30 },
-      { "id": "rest", "restTime": 10 },
-      { "id": "clinch-knee", "workTime": 30 }
+      { "id": "shadow-boxing", "workTime": 120 },
+      { "id": "rest", "restTime": 30 },
+      { "id": "jab-cross-hook", "workTime": 60 },
+      { "id": "rest", "restTime": 15 },
+      { "id": "teep-kick", "workTime": 60 },
+      { "id": "rest", "restTime": 15 },
+      { "id": "roundhouse-kick", "workTime": 60 },
+      { "id": "rest", "restTime": 15 },
+      { "id": "power-knees", "workTime": 60 },
+      { "id": "rest", "restTime": 60 },
+      { "id": "jab-cross-hook", "workTime": 60 },
+      { "id": "rest", "restTime": 15 },
+      { "id": "roundhouse-kick", "workTime": 60 }
     ]
   }
 }
